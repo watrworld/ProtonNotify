@@ -1,0 +1,26 @@
+# Private configuration and credentials
+config.json
+.env
+*.pem
+*.key
+*.gpg
+*.secret
+
+# Runtime files
+state.json
+state.tmp
+protonnotify.lock
+*.log
+*.pid
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Editors
+*.swp
+*~
+
+# Local backup files
+*.bak

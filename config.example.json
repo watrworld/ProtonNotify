@@ -1,0 +1,11 @@
+{
+    "host": "127.0.0.1",
+    "port": 1143,
+    "username": "your-email@proton.me",
+    "certificate": "bridge-cert.pem",
+    "mode": "idle",
+    "poll_interval_seconds": 300,
+    "idle_timeout_seconds": 240,
+    "reconnect_delay_seconds": 30,
+    "show_subject": false
+}
